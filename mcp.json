@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "idx-ojk-disclosures": {
+      "url": "https://mcp.apify.com/?tools=alpery/idx-ojk-disclosures-mcp"
+    }
+  }
+}
