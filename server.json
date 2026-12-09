@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hojicha39/idx-ojk-disclosures-mcp",
+  "title": "IDX Indonesia Disclosures & OJK Legal Entity Checker",
+  "description": "Indonesia IDX/BEI corporate disclosures and OJK/Satgas PASTI licensed vs illegal fintech checker.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hojicha39/idx-ojk-disclosures-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://hojicha39.github.io/idx-ojk-disclosures-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/idx-ojk"
+    }
+  ]
+}
