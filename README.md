@@ -2,6 +2,7 @@
 
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-Listed-00C853?logo=apify)](https://apify.com/alpery/idx-ojk-disclosures-mcp)
 [![MCP Remote](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://mcp.apify.com/?tools=alpery/idx-ojk-disclosures-mcp)
+[![IDX Indonesia Disclosures & OJK Legal Entity Checker MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/idx-indonesia-disclosures-and-ojk-legal-entity-checker/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/idx-indonesia-disclosures-and-ojk-legal-entity-checker)
 [![License: MIT](https://img.shields.io/badge/Docs%20License-MIT-yellow.svg)](LICENSE)
 
 Official **Indonesia Stock Exchange (IDX / BEI) Corporate Disclosures Feed** and **OJK / Satgas PASTI Licensed vs Illegal Fintech Entity Checker** exposed as a hosted remote **Model Context Protocol (MCP)** server and REST API on Apify.
